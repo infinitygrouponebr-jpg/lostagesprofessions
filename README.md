@@ -3,7 +3,7 @@
 Minecraft ModJam 2026 — **Echoes of the Past**  
 Minecraft 26.1+ · NeoForge
 
-Lost Ages Professions is a small, stable foundation for an ancient-survival profession mod. Players rediscover lost paths of knowledge through ruins, relics, old skills, and profession progression.
+Lost Ages Professions is a small, stable foundation for an ancient-survival profession mod. Players rediscover lost paths of knowledge through ruins, relics, old skills, and profession progression. The initial mod version is `0.1.0`.
 
 ## Professions
 

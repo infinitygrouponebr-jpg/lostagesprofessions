@@ -1,0 +1,22 @@
+license="All Rights Reserved"
+
+[[mods]]
+modId="lostagesprofessions"
+version="0.1.0"
+displayName="Lost Ages Professions"
+authors="InfinityGroup"
+description='''Ancient professions, forgotten knowledge, and survival among the echoes of lost ages.'''
+
+[[dependencies.lostagesprofessions]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.25-beta,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.lostagesprofessions]]
+modId="minecraft"
+type="required"
+versionRange="[26.1]"
+ordering="NONE"
+side="BOTH"

@@ -11,8 +11,10 @@ public final class ProfessionManager {
     public static ProfessionData getData(Player player) { return player.getData(ProfessionStorage.PROFESSION_DATA.get()); }
 
     public static void initialize(Player player) {
+        boolean isNewData = !player.hasData(ProfessionStorage.PROFESSION_DATA.get());
         ProfessionData data = getData(player);
-        if (data.getProfession() == null) data.setProfession(ProfessionType.fromString(CommonConfig.STARTING_PROFESSION.get()));
+        if (isNewData) data.setProfession(ProfessionType.fromString(CommonConfig.STARTING_PROFESSION.get()));
+        if (data.getProfession() == null) data.setProfession(ProfessionType.NONE);
         data.setLevel(data.getLevel());
         data.setXp(data.getXp());
     }
