@@ -1,0 +1,71 @@
+Enabling dist annotations on PMJ
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\profession\ProfessionStorage.java:13: error: no suitable method found for serialize(Codec<ProfessionData>)
+            AttachmentType.builder(ProfessionData::new).serialize(ProfessionData.CODEC).copyOnDeath().build());
+                                                       ^
+    method Builder.serialize(IAttachmentSerializer<ProfessionData>) is not applicable
+      (argument mismatch; Codec<ProfessionData> cannot be converted to IAttachmentSerializer<ProfessionData>)
+    method Builder.serialize(MapCodec<ProfessionData>) is not applicable
+      (argument mismatch; Codec<ProfessionData> cannot be converted to MapCodec<ProfessionData>)
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:17: error: no suitable method found for register(String,AncientPro[...]::new)
+    public static final DeferredItem<Item> ANCIENT_PROFESSION_TABLET = ITEMS.register("ancient_profession_tablet", AncientProfessionTablet::new);
+                                                                            ^
+    method Items.<I#1>register(String,Function<Identifier,? extends I#1>) is not applicable
+      (cannot infer type-variable(s) I#1
+        (argument mismatch; invalid constructor reference
+          incompatible types: Identifier cannot be converted to Properties))
+    method Items.<I#2>register(String,Supplier<? extends I#2>) is not applicable
+      (cannot infer type-variable(s) I#2
+        (argument mismatch; invalid constructor reference
+          constructor AncientProfessionTablet in class AncientProfessionTablet cannot be applied to given types
+            required: Properties
+            found:    no arguments
+            reason: actual and formal argument lists differ in length))
+  where I#1,I#2 are type-variables:
+    I#1 extends Item declared in method <I#1>register(String,Function<Identifier,? extends I#1>)
+    I#2 extends Item declared in method <I#2>register(String,Supplier<? extends I#2>)
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:29: error: isClientSide has private access in Level
+            if (!level.isClientSide && CommonConfig.ENABLE_PROFESSION_TABLET.get()) {
+                      ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+3 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\profession\ProfessionStorage.java:13: error: no suitable method found for serialize(Codec<ProfessionData>)
+              AttachmentType.builder(ProfessionData::new).serialize(ProfessionData.CODEC).copyOnDeath().build());
+                                                         ^
+      method Builder.serialize(IAttachmentSerializer<ProfessionData>) is not applicable
+        (argument mismatch; Codec<ProfessionData> cannot be converted to IAttachmentSerializer<ProfessionData>)
+      method Builder.serialize(MapCodec<ProfessionData>) is not applicable
+        (argument mismatch; Codec<ProfessionData> cannot be converted to MapCodec<ProfessionData>)
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:17: error: no suitable method found for register(String,AncientPro[...]::new)
+      public static final DeferredItem<Item> ANCIENT_PROFESSION_TABLET = ITEMS.register("ancient_profession_tablet", AncientProfessionTablet::new);
+                                                                              ^
+      method Items.<I#1>register(String,Function<Identifier,? extends I#1>) is not applicable
+        (cannot infer type-variable(s) I#1
+          (argument mismatch; invalid constructor reference
+            incompatible types: Identifier cannot be converted to Properties))
+      method Items.<I#2>register(String,Supplier<? extends I#2>) is not applicable
+        (cannot infer type-variable(s) I#2
+          (argument mismatch; invalid constructor reference
+            constructor AncientProfessionTablet in class AncientProfessionTablet cannot be applied to given types
+              required: Properties
+              found:    no arguments
+              reason: actual and formal argument lists differ in length))
+    where I#1,I#2 are type-variables:
+      I#1 extends Item declared in method <I#1>register(String,Function<Identifier,? extends I#1>)
+      I#2 extends Item declared in method <I#2>register(String,Supplier<? extends I#2>)
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:29: error: isClientSide has private access in Level
+              if (!level.isClientSide && CommonConfig.ENABLE_PROFESSION_TABLET.get()) {
+                        ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  3 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+BUILD FAILED in 2m 28s

@@ -1,0 +1,21 @@
+Enabling dist annotations on PMJ
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModCreativeTabs.java:14: error: Item.getDefaultInstance() is defined in an inaccessible class or interface
+            .icon(() -> ModItems.ANCIENT_PROFESSION_TABLET.get().getDefaultInstance())
+                                                                ^
+1 error
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModCreativeTabs.java:14: error: Item.getDefaultInstance() is defined in an inaccessible class or interface
+              .icon(() -> ModItems.ANCIENT_PROFESSION_TABLET.get().getDefaultInstance())
+                                                                  ^
+  1 error
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+BUILD FAILED in 2m 25s

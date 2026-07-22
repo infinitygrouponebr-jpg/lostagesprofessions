@@ -1,0 +1,76 @@
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if "Windows_NT" == "Windows_NT" setlocal
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set DIRNAME=C:\Users\Slayer\Downloads\lostagesprofessions\ 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if "C:\Users\Slayer\Downloads\lostagesprofessions\" == "" set DIRNAME=. 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set APP_BASE_NAME=gradlew 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set APP_HOME=C:\Users\Slayer\Downloads\lostagesprofessions\ 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>for %i in ("C:\Users\Slayer\Downloads\lostagesprofessions\") do set APP_HOME=%~fi 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set APP_HOME=C:\Users\Slayer\Downloads\lostagesprofessions\ 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set JAVA_HOME=C:\Users\Slayer\MCreatorWorkspaces\the_rust\run\config\oracleJdk-25 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set JAVA_EXE=C:\Users\Slayer\MCreatorWorkspaces\the_rust\run\config\oracleJdk-25/bin/java.exe 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if exist "C:\Users\Slayer\MCreatorWorkspaces\the_rust\run\config\oracleJdk-25/bin/java.exe" goto execute 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set CLASSPATH= 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>"C:\Users\Slayer\MCreatorWorkspaces\the_rust\run\config\oracleJdk-25/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "C:\Users\Slayer\Downloads\lostagesprofessions\\gradle\wrapper\gradle-wrapper.jar" clean build --no-daemon 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+
+> Task :clean
+> Task :neoFormListLibraries FROM-CACHE
+> Task :neoFormListTransformLibraries FROM-CACHE
+> Task :cacheVersionManifest26.1.2 UP-TO-DATE
+> Task :cacheVersionExecutableClient26.1.2 UP-TO-DATE
+> Task :cacheVersionExecutableServer26.1.2 UP-TO-DATE
+> Task :neoFormSetup FROM-CACHE
+> Task :neoFormDecompile FROM-CACHE
+> Task :neoFormPatch FROM-CACHE
+> Task :neoFormPatchUserDev FROM-CACHE
+> Task :neoFormTransformSource
+> Task :neoFormTransformSource FROM-CACHE
+> Task :neoFormRecompile
+> Task :neoFormRecompile FROM-CACHE
+> Task :supplyRawJarForneoFormJoined26.1.2-1
+> Task :selectRawArtifactNg_dummy_ng.net.neoforged_neoforge_26.1.2.25-beta UP-TO-DATE
+
+> Task :compileJava
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/Slayer/Downloads/lostagesprofessions/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+15 actionable tasks: 3 executed, 8 from cache, 4 up-to-date
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if 1 EQU 0 goto mainEnd 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>rem Set variable GRADLE_EXIT_CONSOLE if you need the _script_ return code instead of 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>rem the _cmd.exe /c_ return code! 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set EXIT_CODE=1 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if 1 EQU 0 set EXIT_CODE=1 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if not "" == "" exit 1 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>exit /b 1 

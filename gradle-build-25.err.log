@@ -1,0 +1,363 @@
+Enabling dist annotations on PMJ
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.intellij.util.containers.Unsafe (file:/C:/Users/Slayer/.gradle/caches/modules-2/files-2.1/net.neoforged.jst/jst-cli-bundle/2.0.1/6c22111132c294caf1103eb62ecf31b89813c015/jst-cli-bundle-2.0.1.jar)
+WARNING: Please consider reporting this to the maintainers of class com.intellij.util.containers.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\world\level\block\entity\TheEndGatewayBlockEntity.java:230: warning: [removal] getHighestSectionPosition() in ChunkAccess has been deprecated and marked for removal
+        int maxY = chunk.getHighestSectionPosition() + 16 - 1;
+                        ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\world\level\biome\BiomeSpecialEffects.java:92: warning: [removal] BIOME_INFO_NOISE in Biome has been deprecated and marked for removal
+                double groundValue = Biome.BIOME_INFO_NOISE.getValue(x * 0.0225, z * 0.0225, false);
+                                          ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\world\level\levelgen\Heightmap.java:48: warning: [removal] getHighestSectionPosition() in ChunkAccess has been deprecated and marked for removal
+            int highestSectionPosition = chunk.getHighestSectionPosition() + 16;
+                                              ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\world\level\levelgen\placement\NoiseBasedCountPlacement.java:35: warning: [removal] BIOME_INFO_NOISE in Biome has been deprecated and marked for removal
+        double flowerNoise = Biome.BIOME_INFO_NOISE.getValue(origin.getX() / this.noiseFactor, origin.getZ() / this.noiseFactor, false);
+                                  ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\world\level\levelgen\placement\NoiseThresholdCountPlacement.java:35: warning: [removal] BIOME_INFO_NOISE in Biome has been deprecated and marked for removal
+        double flowerNoise = Biome.BIOME_INFO_NOISE.getValue(origin.getX() / 200.0, origin.getZ() / 200.0, false);
+                                  ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\data\recipes\RecipeProvider.java:897: warning: [removal] parent(Identifier) in Builder has been deprecated and marked for removal
+                                return Advancement.Builder.recipeAdvancement().parent(RecipeBuilder.ROOT_RECIPE_ADVANCEMENT);
+                                                                              ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\server\packs\FilePackResources.java:204: warning: [removal] finalize() in Object has been deprecated and marked for removal
+        protected void finalize() throws Throwable {
+                       ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\server\packs\FilePackResources.java:206: warning: [removal] finalize() in Object has been deprecated and marked for removal
+            super.finalize();
+                 ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\server\packs\resources\FallbackResourceManager.java:344: warning: [removal] finalize() in Object has been deprecated and marked for removal
+        protected void finalize() throws Throwable {
+                       ^
+C:\Users\Slayer\Downloads\lostagesprofessions\build\neoForm\neoFormJoined26.1.2-1\steps\transformSource\transformed\net\minecraft\server\packs\resources\FallbackResourceManager.java:349: warning: [removal] finalize() in Object has been deprecated and marked for removal
+            super.finalize();
+                 ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+10 warnings
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:31: error: cannot find symbol
+                        .then(Commands.argument("player", EntityArgument.player()).requires(source -> source.hasPermission(2))
+                                                                                                            ^
+  symbol:   method hasPermission(int)
+  location: variable source of type CommandSourceStack
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:33: error: cannot find symbol
+                .then(Commands.literal("set").requires(source -> source.hasPermission(2))
+                                                                       ^
+  symbol:   method hasPermission(int)
+  location: variable source of type CommandSourceStack
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:37: error: cannot find symbol
+                .then(Commands.literal("addxp").requires(source -> source.hasPermission(2) && CommonConfig.ENABLE_DEBUG_COMMANDS.get())
+                                                                         ^
+  symbol:   method hasPermission(int)
+  location: variable source of type CommandSourceStack
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:41: error: cannot find symbol
+                .then(Commands.literal("reset").requires(source -> source.hasPermission(2))
+                                                                         ^
+  symbol:   method hasPermission(int)
+  location: variable source of type CommandSourceStack
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\profession\ProfessionStorage.java:13: error: no suitable method found for serialize(Codec<ProfessionData>)
+            AttachmentType.builder(ProfessionData::new).serialize(ProfessionData.CODEC).copyOnDeath().build());
+                                                       ^
+    method Builder.serialize(IAttachmentSerializer<ProfessionData>) is not applicable
+      (argument mismatch; Codec<ProfessionData> cannot be converted to IAttachmentSerializer<ProfessionData>)
+    method Builder.serialize(MapCodec<ProfessionData>) is not applicable
+      (argument mismatch; Codec<ProfessionData> cannot be converted to MapCodec<ProfessionData>)
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:17: error: no suitable method found for register(String,AncientPro[...]::new)
+    public static final DeferredItem<Item> ANCIENT_PROFESSION_TABLET = ITEMS.register("ancient_profession_tablet", AncientProfessionTablet::new);
+                                                                            ^
+    method Items.<I#1>register(String,Function<Identifier,? extends I#1>) is not applicable
+      (cannot infer type-variable(s) I#1
+        (argument mismatch; invalid constructor reference
+          incompatible types: Identifier cannot be converted to Properties))
+    method Items.<I#2>register(String,Supplier<? extends I#2>) is not applicable
+      (cannot infer type-variable(s) I#2
+        (argument mismatch; invalid constructor reference
+          constructor AncientProfessionTablet in class AncientProfessionTablet cannot be applied to given types
+            required: Properties
+            found:    no arguments
+            reason: actual and formal argument lists differ in length))
+  where I#1,I#2 are type-variables:
+    I#1 extends Item declared in method <I#1>register(String,Function<Identifier,? extends I#1>)
+    I#2 extends Item declared in method <I#2>register(String,Supplier<? extends I#2>)
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:29: error: isClientSide has private access in Level
+            if (!level.isClientSide && CommonConfig.ENABLE_PROFESSION_TABLET.get()) {
+                      ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+7 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\profession\ProfessionStorage.java:13: error: no suitable method found for serialize(Codec<ProfessionData>)
+              AttachmentType.builder(ProfessionData::new).serialize(ProfessionData.CODEC).copyOnDeath().build());
+                                                         ^
+      method Builder.serialize(IAttachmentSerializer<ProfessionData>) is not applicable
+        (argument mismatch; Codec<ProfessionData> cannot be converted to IAttachmentSerializer<ProfessionData>)
+      method Builder.serialize(MapCodec<ProfessionData>) is not applicable
+        (argument mismatch; Codec<ProfessionData> cannot be converted to MapCodec<ProfessionData>)
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:17: error: no suitable method found for register(String,AncientPro[...]::new)
+      public static final DeferredItem<Item> ANCIENT_PROFESSION_TABLET = ITEMS.register("ancient_profession_tablet", AncientProfessionTablet::new);
+                                                                              ^
+      method Items.<I#1>register(String,Function<Identifier,? extends I#1>) is not applicable
+        (cannot infer type-variable(s) I#1
+          (argument mismatch; invalid constructor reference
+            incompatible types: Identifier cannot be converted to Properties))
+      method Items.<I#2>register(String,Supplier<? extends I#2>) is not applicable
+        (cannot infer type-variable(s) I#2
+          (argument mismatch; invalid constructor reference
+            constructor AncientProfessionTablet in class AncientProfessionTablet cannot be applied to given types
+              required: Properties
+              found:    no arguments
+              reason: actual and formal argument lists differ in length))
+    where I#1,I#2 are type-variables:
+      I#1 extends Item declared in method <I#1>register(String,Function<Identifier,? extends I#1>)
+      I#2 extends Item declared in method <I#2>register(String,Supplier<? extends I#2>)
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:29: error: isClientSide has private access in Level
+              if (!level.isClientSide && CommonConfig.ENABLE_PROFESSION_TABLET.get()) {
+                        ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:31: error: cannot find symbol
+                          .then(Commands.argument("player", EntityArgument.player()).requires(source -> source.hasPermission(2))
+                                                                                                              ^
+    symbol:   method hasPermission(int)
+    location: variable source of type CommandSourceStack
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:33: error: cannot find symbol
+                  .then(Commands.literal("set").requires(source -> source.hasPermission(2))
+                                                                         ^
+    symbol:   method hasPermission(int)
+    location: variable source of type CommandSourceStack
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:37: error: cannot find symbol
+                  .then(Commands.literal("addxp").requires(source -> source.hasPermission(2) && CommonConfig.ENABLE_DEBUG_COMMANDS.get())
+                                                                           ^
+    symbol:   method hasPermission(int)
+    location: variable source of type CommandSourceStack
+  C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:41: error: cannot find symbol
+                  .then(Commands.literal("reset").requires(source -> source.hasPermission(2))
+                                                                           ^
+    symbol:   method hasPermission(int)
+    location: variable source of type CommandSourceStack
+  7 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to generate a Build Scan (powered by Develocity).
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileJava'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler output below.
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\profession\ProfessionStorage.java:13: error: no suitable method found for serialize(Codec<ProfessionData>)
+            AttachmentType.builder(ProfessionData::new).serialize(ProfessionData.CODEC).copyOnDeath().build());
+                                                       ^
+    method Builder.serialize(IAttachmentSerializer<ProfessionData>) is not applicable
+      (argument mismatch; Codec<ProfessionData> cannot be converted to IAttachmentSerializer<ProfessionData>)
+    method Builder.serialize(MapCodec<ProfessionData>) is not applicable
+      (argument mismatch; Codec<ProfessionData> cannot be converted to MapCodec<ProfessionData>)
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:17: error: no suitable method found for register(String,AncientPro[...]::new)
+    public static final DeferredItem<Item> ANCIENT_PROFESSION_TABLET = ITEMS.register("ancient_profession_tablet", AncientProfessionTablet::new);
+                                                                            ^
+    method Items.<I#1>register(String,Function<Identifier,? extends I#1>) is not applicable
+      (cannot infer type-variable(s) I#1
+        (argument mismatch; invalid constructor reference
+          incompatible types: Identifier cannot be converted to Properties))
+    method Items.<I#2>register(String,Supplier<? extends I#2>) is not applicable
+      (cannot infer type-variable(s) I#2
+        (argument mismatch; invalid constructor reference
+          constructor AncientProfessionTablet in class AncientProfessionTablet cannot be applied to given types
+            required: Properties
+            found:    no arguments
+            reason: actual and formal argument lists differ in length))
+  where I#1,I#2 are type-variables:
+    I#1 extends Item declared in method <I#1>register(String,Function<Identifier,? extends I#1>)
+    I#2 extends Item declared in method <I#2>register(String,Supplier<? extends I#2>)
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\registry\ModItems.java:29: error: isClientSide has private access in Level
+            if (!level.isClientSide && CommonConfig.ENABLE_PROFESSION_TABLET.get()) {
+                      ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:31: error: cannot find symbol
+                        .then(Commands.argument("player", EntityArgument.player()).requires(source -> source.hasPermission(2))
+                                                                                                            ^
+  symbol:   method hasPermission(int)
+  location: variable source of type CommandSourceStack
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:33: error: cannot find symbol
+                .then(Commands.literal("set").requires(source -> source.hasPermission(2))
+                                                                       ^
+  symbol:   method hasPermission(int)
+  location: variable source of type CommandSourceStack
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:37: error: cannot find symbol
+                .then(Commands.literal("addxp").requires(source -> source.hasPermission(2) && CommonConfig.ENABLE_DEBUG_COMMANDS.get())
+                                                                         ^
+  symbol:   method hasPermission(int)
+  location: variable source of type CommandSourceStack
+C:\Users\Slayer\Downloads\lostagesprofessions\src\main\java\com\infinitygroup\lostagesprofessions\command\LostAgesCommand.java:41: error: cannot find symbol
+                .then(Commands.literal("reset").requires(source -> source.hasPermission(2))
+                                                                         ^
+  symbol:   method hasPermission(int)
+  location: variable source of type CommandSourceStack
+7 errors
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:89)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:50)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:98)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:46)
+	at org.gradle.api.internal.tasks.compile.ModuleApplicationNameWritingCompiler.execute(ModuleApplicationNameWritingCompiler.java:36)
+	at org.gradle.jvm.toolchain.internal.DefaultToolchainJavaCompiler.execute(DefaultToolchainJavaCompiler.java:57)
+	at org.gradle.api.tasks.compile.JavaCompile.lambda$createToolchainCompiler$3(JavaCompile.java:206)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompiler.execute(CleaningJavaCompiler.java:53)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalCompilerFactory.lambda$createRebuildAllCompiler$0(IncrementalCompilerFactory.java:55)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:70)
+	at org.gradle.api.internal.tasks.compile.incremental.SelectiveCompiler.execute(SelectiveCompiler.java:44)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:66)
+	at org.gradle.api.internal.tasks.compile.incremental.IncrementalResultStoringCompiler.execute(IncrementalResultStoringCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:64)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler$1.call(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.compile.CompileJavaBuildOperationReportingCompiler.execute(CompileJavaBuildOperationReportingCompiler.java:48)
+	at org.gradle.api.tasks.compile.JavaCompile.performCompilation(JavaCompile.java:224)
+	at org.gradle.api.tasks.compile.JavaCompile.performIncrementalCompilation(JavaCompile.java:165)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:150)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:45)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.execute(IncrementalTaskAction.java:26)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:237)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:220)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:203)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:170)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:68)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:38)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:28)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeAndStoreInCache(BuildCacheStep.java:145)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$4(BuildCacheStep.java:101)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$5(BuildCacheStep.java:101)
+	at org.gradle.internal.Try$Success.map(Try.java:170)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithCache(BuildCacheStep.java:85)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$0(BuildCacheStep.java:74)
+	at org.gradle.internal.Either$Left.fold(Either.java:116)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:64)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:35)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:62)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:40)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:76)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:136)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:66)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:38)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:297)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+	... 30 more
+
+
+BUILD FAILED in 14m 30s

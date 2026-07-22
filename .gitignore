@@ -19,3 +19,9 @@ hs_err_pid*
 
 # Common working directory
 run
+
+# NeoForge development runs and generated data
+run*/
+src/generated/resources/.cache/
+logs/
+crash-reports/

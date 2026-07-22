@@ -1,0 +1,30 @@
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if "Windows_NT" == "Windows_NT" setlocal
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set DIRNAME=C:\Users\Slayer\Downloads\lostagesprofessions\ 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if "C:\Users\Slayer\Downloads\lostagesprofessions\" == "" set DIRNAME=. 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set APP_BASE_NAME=gradlew 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set APP_HOME=C:\Users\Slayer\Downloads\lostagesprofessions\ 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>for %i in ("C:\Users\Slayer\Downloads\lostagesprofessions\") do set APP_HOME=%~fi 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set APP_HOME=C:\Users\Slayer\Downloads\lostagesprofessions\ 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set DEFAULT_JVM_OPTS="-Xmx64m" "-Xms64m" 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if defined JAVA_HOME goto findJavaFromJavaHome 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set JAVA_EXE=C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot/bin/java.exe 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>if exist "C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot/bin/java.exe" goto execute 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>set CLASSPATH= 
+
+C:\Users\Slayer\Downloads\lostagesprofessions>"C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot/bin/java.exe" "-Xmx64m" "-Xms64m"   "-Dorg.gradle.appname=gradlew" -classpath "" -jar "C:\Users\Slayer\Downloads\lostagesprofessions\\gradle\wrapper\gradle-wrapper.jar" clean build --no-daemon --stacktrace 
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
